@@ -473,7 +473,7 @@ function VideoModal({ open, onOpenChange }: { open: boolean; onOpenChange: (open
               className="size-full"
             />
           ) : SURPRISE_VIDEO_URL ? (
-            <video src={SURPRISE_VIDEO_URL} controls autoPlay playsInline className="size-full">
+            <video src={SURPRISE_VIDEO_URL} controls autoPlay playsInline className="size-full object-contain">
               <track kind="captions" />
             </video>
           ) : (

@@ -1,6 +1,6 @@
 export type QuizQuestion={title:string;text:string;note:string;options:string[]};
 export const GROOM_NAME='Your groom';
-export const SURPRISE_VIDEO_URL='https://player.cloudinary.com/embed/?cloud_name=ebmkxwqy&public_id=IMG_2047';
+export const SURPRISE_VIDEO_URL='https://res.cloudinary.com/ebmkxwqy/video/upload/IMG_2047.mp4';
 export const QUESTIONS:QuizQuestion[]=[
 {title:'The very important question',text:'If you have 10 chocolates and someone asks for 2, how many do you have left?',note:'Choose carefully. I’m watching the chocolate.',options:['8','10 (because I’m not sharing)','Depends on who is asking.']},
 {title:'Solve this extremely difficult riddle.',text:'What has hands but cannot clap?',note:'Surely this one is easy.',options:['A clock','A mannequin','Your future husband when he’s in trouble.']},
