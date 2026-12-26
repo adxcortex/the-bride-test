@@ -448,8 +448,13 @@ function youtubeEmbed(url: string): string | null {
   return match?.[1] ? `https://www.youtube.com/embed/${match[1]}?autoplay=1&rel=0` : null;
 }
 
+function cloudinaryEmbed(url: string): string | null {
+  return url.includes("player.cloudinary.com/embed/") ? url : null;
+}
+
 function VideoModal({ open, onOpenChange }: { open: boolean; onOpenChange: (open: boolean) => void }) {
   const embed = youtubeEmbed(SURPRISE_VIDEO_URL);
+  const cloudinary = cloudinaryEmbed(SURPRISE_VIDEO_URL);
 
   return (
     <Dialog open={open} onOpenChange={onOpenChange}>
@@ -459,9 +464,9 @@ function VideoModal({ open, onOpenChange }: { open: boolean; onOpenChange: (open
         </DialogTitle>
         <DialogDescription className="sr-only">Your surprise video</DialogDescription>
         <div className="aspect-video w-full overflow-hidden rounded-2xl border border-border bg-video">
-          {embed ? (
+          {embed || cloudinary ? (
             <iframe
-              src={embed}
+              src={embed || cloudinary || ""}
               title="Your surprise video"
               allow="autoplay; encrypted-media; fullscreen; picture-in-picture"
               allowFullScreen
