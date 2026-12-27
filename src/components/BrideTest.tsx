@@ -175,7 +175,7 @@ function Intro({ onBegin }: { onBegin: () => void }) {
         <div className="mb-8 text-center">
           <div className="text-center">
             <div className="mx-auto flex size-28 items-center justify-center rounded-full border border-primary/30 bg-background/70 text-5xl shadow-sm">♡</div>
-            <p className="mt-5 font-serif text-2xl italic text-primary">Lachu &amp; her groom</p>
+            <p className="mt-5 font-serif text-2xl italic text-primary">Miss to Mrs. LA</p>
             <p className="mt-1 text-[0.65rem] font-medium tracking-[0.24em] text-muted-foreground uppercase">A little test of love</p>
           </div>
           <span className="absolute left-12 top-12 text-2xl text-primary/60">✦</span>
@@ -294,8 +294,7 @@ function Quiz({
             {question.title}
           </h2>
           <p className="mt-3 text-lg leading-relaxed text-foreground/85 sm:text-xl">{question.text}</p>
-          <p className="mt-5 border-l border-gold/50 pl-4 font-hand text-2xl leading-snug text-gold">
-            {question.note}
+          <p className="hidden">
             <span className="mt-1 block text-[0.62rem] font-medium tracking-[0.2em] text-muted-foreground uppercase [font-family:var(--font-sans)]">
               — {GROOM_NAME}
             </span>
